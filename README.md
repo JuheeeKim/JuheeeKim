@@ -9,12 +9,12 @@ Backend Developer
 #### Experience
 
 - Ajou University, History & Software (Double Major)
-- KOPLE, Backend Developer (2026.01 ~ 2026.06)
-- IT's TIME 8th, Backend Developer (2025.09 ~ 2026.01)
-- Pirogramming 22nd, Organizer (2024.12 ~ 2025.01)
-- Pirogramming 21st, Backend Developer & PM (2024.06 ~ 2024.08)
-- NAVER Software Education, Mentor (2023.12 ~ 2024.02)
-- Codehana Codeone, Mentor (2022.09 ~ 2022.11)
+- [KOPLE](https://www.thekople.com/), Backend Developer (2026.01 ~ 2026.06)
+- [IT's TIME](https://www.instagram.com/its_stime_/) 8th, Backend Developer (2025.09 ~ 2026.01)
+- [Pirogramming](https://pirogramming.com/) 22nd, Organizer (2024.12 ~ 2025.01)
+- [Pirogramming](https://pirogramming.com/) 21st, Backend Developer & PM (2024.06 ~ 2024.08)
+- [NAVER Software Education](https://connect.or.kr/), Mentor (2023.12 ~ 2024.02)
+- [Codehana Codeone](https://www.codehana.co.kr/), Mentor (2022.09 ~ 2022.11)
 
 #### Awards
 
